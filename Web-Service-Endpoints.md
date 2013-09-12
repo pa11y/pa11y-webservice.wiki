@@ -1,0 +1,82 @@
+This page contains documentation on all available web-service endpoints in pa11y-ws.
+
+
+POST /tasks
+-----------
+Create a new [task][task].
+
+Request body must be a JSON object representing the new task. It should have the following properties:
+
+**url**  
+*(string)* The URL of the new task.
+
+**standard**  
+*(string)* The accessibility standard to test the URL against. One of `Section508`, `WCAG2A`, `WCAG2AA`, `WCAG2AAA`.
+
+**ignore**  
+*(array)* *optional* A list of [rules][rules] which can be safely ignored by the reporter.
+
+The response status will be `201` if the task was created successfully. The response body will contain a JSON representation of the newly created [task][task]. The `Location` header will point to the task's endpoint.
+
+
+GET /tasks
+----------
+Get all of the [tasks][task] in the application.
+
+The response status will be `200` if tasks could be retrieved, and the response body will contain a JSON array of [task][task] objects.
+
+
+GET /tasks/results
+------------------
+Get [results][result] for all of the [tasks][task] in the application.
+
+The following (optional) query string parameters can be used to filter and manipulate results:
+
+**from**  
+*(date-string)* The earliest recorded results to retrieve. Defaults to 30 days ago.
+
+**to**  
+*(date-string)* The latest recorded results to retrieve. Defaults to now.
+
+**full**  
+*(boolean)* Whether to include full results in the response. If this is not present, then only error/warning/notice counts will be included. Defaults to `false`.
+
+The response status will be `200` if results could be retrieved, and the response body will contain a JSON array of [result][result] objects.
+
+
+GET /tasks/{id}
+---------------
+Get a single [task][task] by ID.
+
+The response status will be `200` if the task was found, and the response body will contain a JSON representation of the [task][task].
+
+
+DELETE /tasks/{id}
+---------------
+Delete a [task][task] by ID.
+
+The response status will be `204` if the task was deleted.
+
+
+GET /tasks/{id}/results
+-----------------------
+Get [results][result] for a single [task][task] by ID.
+
+The following (optional) query string parameters can be used to filter and manipulate results:
+
+**from**  
+*(date-string)* The earliest recorded results to retrieve. Defaults to 30 days ago.
+
+**to**  
+*(date-string)* The latest recorded results to retrieve. Defaults to now.
+
+**full**  
+*(boolean)* Whether to include full results in the response. If this is not present, then only error/warning/notice counts will be included. Defaults to `false`.
+
+The response status will be `200` if results could be retrieved, and the response body will contain a JSON array of [result][result] objects.
+
+
+
+[result]: https://github.com/rowanmanning/pa11y-ws/wiki/Resource-Types#result
+[rules]: https://github.com/nature/pa11y/wiki/HTML-CodeSniffer-Rules
+[task]: https://github.com/rowanmanning/pa11y-ws/wiki/Resource-Types#task
