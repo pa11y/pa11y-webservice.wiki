@@ -29,6 +29,7 @@ A result looks like this:
 {
     "id": "522f263ccd4cc6fd52000012",
     "task": "522f263ccd4cc6fd52000011",
+    "date": 1379340979186,
     "count": {
         "error": 2,
         "warning": 4,
