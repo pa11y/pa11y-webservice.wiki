@@ -13,9 +13,12 @@ A task looks like this:
     "id": "522f263ccd4cc6fd52000011",
     "url": "nature.com",
     "standard": "WCAG2AA",
-    "ignore": []
+    "ignore": [],
+    "last_result": { ... }
 }
 ```
+
+Note: the `last_result` property will only be present if it is requested. See documentation in individual endpoints.
 
 
 Result
@@ -39,6 +42,8 @@ A result looks like this:
     "results": [ ... ]
 }
 ```
+
+Note: the `results` property will only be present if it is requested. See documentation in individual endpoints.
 
 
 [pa11y]: https://github.com/nature/pa11y
