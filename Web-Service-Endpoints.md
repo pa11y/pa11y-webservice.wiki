@@ -76,6 +76,18 @@ The following (optional) query string parameters can be used to filter and manip
 The response status will be `200` if results could be retrieved, and the response body will contain a JSON array of [result][result] objects.
 
 
+GET /tasks/{id}/results/{id}
+----------------------------
+Get a single [result][result] by ID.
+
+The following (optional) query string parameters can be used to manipulate the output:
+
+**full**  
+*(boolean)* Whether to include full results in the response. If this is not present, then only error/warning/notice counts will be included. Defaults to `false`.
+
+The response status will be `200` if the result was found, and the response body will contain a JSON representation of the [result][result].
+
+
 
 [result]: https://github.com/rowanmanning/pa11y-ws/wiki/Resource-Types#result
 [rules]: https://github.com/nature/pa11y/wiki/HTML-CodeSniffer-Rules
