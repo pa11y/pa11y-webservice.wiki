@@ -32,7 +32,7 @@ A result looks like this:
 {
     "id": "522f263ccd4cc6fd52000012",
     "task": "522f263ccd4cc6fd52000011",
-    "date": 1379340979186,
+    "date": "2013-09-16T14:16:19.186Z",
     "count": {
         "error": 2,
         "warning": 4,
