@@ -23,6 +23,11 @@ GET /tasks
 ----------
 Get all of the [tasks][task] in the application.
 
+The following (optional) query string parameters can be used to manipulate results:
+
+**lastres**  
+*(boolean)* Whether to include the `last_result` property in the output. Defaults to `false`.
+
 The response status will be `200` if tasks could be retrieved, and the response body will contain a JSON array of [task][task] objects.
 
 
@@ -47,6 +52,11 @@ The response status will be `200` if results could be retrieved, and the respons
 GET /tasks/{id}
 ---------------
 Get a single [task][task] by ID.
+
+The following (optional) query string parameters can be used to manipulate results:
+
+**lastres**  
+*(boolean)* Whether to include the `last_result` property in the output. Defaults to `false`.
 
 The response status will be `200` if the task was found, and the response body will contain a JSON representation of the [task][task].
 
