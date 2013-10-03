@@ -68,6 +68,13 @@ Delete a [task][task] by ID.
 The response status will be `204` if the task was deleted.
 
 
+POST /tasks/{id}/run
+--------------------
+Run a [task][task] by ID, generating new results.
+
+The response status will be `202`, as the task gets run in the background.
+
+
 GET /tasks/{id}/results
 -----------------------
 Get [results][result] for a single [task][task] by ID.
