@@ -11,14 +11,18 @@ A task looks like this:
 ```json
 {
     "id": "522f263ccd4cc6fd52000011",
+    "name": "Nature Home Page",
     "url": "nature.com",
     "standard": "WCAG2AA",
     "ignore": [],
+    "annotations": [ {type: edit, date: 1385567757583, comment: 'Changed task name'} ],
     "last_result": { ... }
 }
 ```
 
 Note: the `last_result` property will only be present if it is requested. See documentation in individual endpoints.
+
+Note: the `annotations` array will only be present if there are annotations on a task, otherwise the property will not be defined.
 
 
 Result
