@@ -7,6 +7,9 @@ Create a new [task][task].
 
 Request body must be a JSON object representing the new task. It should have the following properties:
 
+**name**  
+*(string)* The name of the new task.
+
 **url**  
 *(string)* The URL of the new task.
 
@@ -61,8 +64,26 @@ The following (optional) query string parameters can be used to manipulate resul
 The response status will be `200` if the task was found, and the response body will contain a JSON representation of the [task][task].
 
 
+PATCH /tasks/{id}
+-----------------
+Edit a [task][task] by ID.
+
+Request body must be a JSON object representing edits to the task. It should have the following properties:
+
+**name**  
+*(string)* The name of the task. This will replace the existing name.
+
+**ignore**  
+*(array)* *optional* A list of [rules][rules] which can be safely ignored by the reporter. This will replace the existing ignore rules entirely.
+
+**comment**  
+*(string)* *optional* A comment indicating what was changed in this edit. This appears in the task's annotations.
+
+The response status will be `200` if the task was updated successfully. The response body will contain a JSON representation of the [task][task] with updates in place.
+
+
 DELETE /tasks/{id}
----------------
+------------------
 Delete a [task][task] by ID.
 
 The response status will be `204` if the task was deleted.
