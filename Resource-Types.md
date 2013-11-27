@@ -15,7 +15,9 @@ A task looks like this:
     "url": "nature.com",
     "standard": "WCAG2AA",
     "ignore": [],
-    "annotations": [ {type: edit, date: 1385567757583, comment: 'Changed task name'} ],
+    "annotations": [
+        {"type": "edit", "date": 1385567757583, "comment": "Changed task name"}
+    ],
     "last_result": { ... }
 }
 ```
