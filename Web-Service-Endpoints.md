@@ -127,6 +127,6 @@ The response status will be `200` if the result was found, and the response body
 
 
 
-[result]: https://github.com/rowanmanning/pa11y-ws/wiki/Resource-Types#result
+[result]: https://github.com/pa11y/webservice/wiki/Resource-Types#result
 [rules]: https://github.com/nature/pa11y/wiki/HTML-CodeSniffer-Rules
-[task]: https://github.com/rowanmanning/pa11y-ws/wiki/Resource-Types#task
+[task]: https://github.com/pa11y/webservice/wiki/Resource-Types#task
