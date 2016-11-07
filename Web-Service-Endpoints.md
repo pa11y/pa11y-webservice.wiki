@@ -19,6 +19,25 @@ Request body must be a JSON object representing the new task. It should have the
 **ignore**  
 *(array)* *optional* A list of [rules][rules] which can be safely ignored by the reporter.
 
+**timeout**  
+*(number)* *optional* The time (in milliseconds) to allow for the tests to run for before failing.
+
+**wait**  
+*(number)* *optional* A time (in milliseconds) to wait before running the tests after the page has loaded.
+
+**username**  
+*(string)* *optional* A username to use if the page is behind basic auth.
+
+**password**  
+*(string)* *optional* A password to use if the page is behind basic auth.
+
+**hideElements**  
+*(string)* *optional* A list of CSS selectors. Matching elements will be ignored in the test run.
+
+**headers**  
+*(object)* *optional* A key/value map of HTTP headers to send to the page being tested.
+
+
 The response status will be `201` if the task was created successfully. The response body will contain a JSON representation of the newly created [task][task]. The `Location` header will point to the task's endpoint.
 
 
@@ -75,6 +94,24 @@ Request body must be a JSON object representing edits to the task. It should hav
 
 **ignore**  
 *(array)* *optional* A list of [rules][rules] which can be safely ignored by the reporter. This will replace the existing ignore rules entirely.
+
+**timeout**  
+*(number)* *optional* The time (in milliseconds) to allow for the tests to run for before failing.
+
+**wait**  
+*(number)* *optional* A time (in milliseconds) to wait before running the tests after the page has loaded.
+
+**username**  
+*(string)* *optional* A username to use if the page is behind basic auth.
+
+**password**  
+*(string)* *optional* A password to use if the page is behind basic auth.
+
+**hideElements**  
+*(string)* *optional* A list of CSS selectors. Matching elements will be ignored in the test run.
+
+**headers**  
+*(object)* *optional* A key/value map of HTTP headers to send to the page being tested.
 
 **comment**  
 *(string)* *optional* A comment indicating what was changed in this edit. This appears in the task's annotations.
